@@ -1,0 +1,19 @@
+import sys; sys.path.insert(0,'.')
+from gen import *
+R=[]
+R.append(make(42,name="Boulette mit Apfel-Speck-Soße",ing_replace={"1 Eier":"1 Ei"},ing_add=("150 g Wasser (für die Kartoffeln)",),outside=(4,)))
+R.append(make(43,name="Flautas! Knusprige Tortillarollen mit Avocado-Tomaten-Salsa",ing_drop=("50 ml Wasser",),outside=(5,)))
+R.append(make(44,name="Schweineschnitzel in Sesam-Honig-Panade",ing_drop=("300 ml Wasser",),ing_add=("1200 g Wasser (zum Dampfgaren)",),note="Kaum Thermomix-Schritte (nur der Reis im Gareinsatz); Paprikagemüse und Schnitzel in der Pfanne.",steps=[
+"Reis im Gareinsatz mit kaltem Wasser spülen, bis das Wasser klar abläuft. 1200 g Wasser und 0,5 TL Salz in den Mixtopf geben, Gareinsatz einsetzen, Reis hineingeben und {18 Min./Varoma/Stufe 1} garen.",
+"In einer kleinen Schüssel die Hälfte der Mayonnaise mit der Sweet-Chili-Soße verrühren. Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden. Paprika und Spitzpaprika halbieren und das Kerngehäuse entfernen. Paprika in ca. 1 cm breite Streifen schneiden, Spitzpaprika in ca. 1 cm dicke halbe Ringe.",
+"Außerhalb des Thermomix: In einer großen Pfanne 1 EL Öl erhitzen und den weißen Teil der Frühlingszwiebel, Paprika und Spitzpaprika ca. 1 Min. anschwitzen. Sojasoße zugeben und auf mittlerer Stufe 5–7 Min. anbraten, bis die Paprika weich ist. Bei Bedarf warm halten.",
+"Außerhalb des Thermomix: In einer großen Schüssel die restliche Mayonnaise und 1 TL Honig verrühren. In einem tiefen Teller Sesam und Semmelbrösel mischen. Schnitzel zuerst gründlich in der Honig-Mayonnaise-Mischung wälzen, dann mit den Sesam-Semmelbröseln panieren und die Panade gut andrücken.",
+"Außerhalb des Thermomix: In einer zweiten großen Pfanne ca. 100 ml Öl bei mittlerer Hitze erwärmen. Schnitzel je Seite 2–4 Min. goldbraun braten, bis das Fleisch nicht mehr rosa ist. Auf Küchenpapier abtropfen lassen.",
+"Gareinsatz herausnehmen und den Reis mit einer Gabel auflockern. Reis und Paprikagemüse auf Teller verteilen, Sesam-Honig-Schnitzel dazu anrichten und die Sweet-Chili-Mayo dazureichen. Mit dem grünen Teil der Frühlingszwiebel garnieren."]))
+R.append(make(45,name="Fruchtige Tarte mit karamellisiertem Porree",note="Ofengericht; Thermomix nur für den karamellisierten Porree.",steps=[
+"Außerhalb des Thermomix: Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vorheizen.",
+"Porree längs halbieren, ggf. noch einmal waschen und in feine Streifen schneiden. Rote Zwiebel abziehen und in feine Streifen schneiden. Blätter vom Zitronenthymian abzupfen und fein hacken. 1 EL Öl, Porree und Zwiebelstreifen in den Mixtopf geben und {7 Min./120°C/Linkslauf/Stufe 1} anbraten (ohne Messbecher, Gareinsatz als Spritzschutz aufsetzen). Wildpreiselbeermarmelade und 1 TL Honig zugeben, {1 Min./120°C/Linkslauf/Stufe 1} mitgaren und mit Salz und Pfeffer abschmecken. In einer kleinen Schüssel 1 EL saure Sahne mit Senf, Zitronenthymian, Salz und Pfeffer verrühren.",
+"Außerhalb des Thermomix: Teig auf einem mit Backpapier ausgelegten Backblech ausrollen und gleichmäßig mit der Saure-Sahne-Creme bestreichen. Porree-Zwiebel-Masse darauf verteilen, Gouda darüberstreuen und die Tarte 15–20 Min. backen, bis der Teig unten goldbraun und aufgegangen ist. Walnüsse für die letzten 3 Min. mitbacken.",
+"Radieschen in dünne Scheiben schneiden. In einer großen Schüssel 1 TL Honig, 1 TL Balsamicoessig, 1 EL Öl, Salz und Pfeffer zu einem Dressing verrühren und die Radieschen zugeben. Petersilie fein hacken. Restliche saure Sahne mit drei Vierteln der Petersilie in der kleinen Schüssel vermengen und mit Salz und Pfeffer abschmecken.",
+"Tarte aus dem Ofen nehmen und kurz abkühlen lassen. Rucola kurz vor dem Servieren unter den Salat heben. Tarte mit restlicher Petersilie bestreuen, vierteln und auf Teller verteilen. Salat dazu anrichten und mit dem Petersilie-Dip servieren."]))
+emit(R,'block5')
